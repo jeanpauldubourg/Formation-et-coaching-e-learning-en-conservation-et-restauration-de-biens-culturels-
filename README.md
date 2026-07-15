@@ -1,0 +1,2 @@
+# Formation-et-coaching-e-learning-en-conservation-et-restauration-de-biens-culturels-
+Cette formation en conservation et restauration des biens culturels se base sur des chartes (Cracovie, Venise, ICOM-CC, UNESCO). Elle apprend l’observation la compréhension des matériaux, techniques et  protocoles pour prévenir les dommages irréversibles, afin de conserver et restaurer les œuvres d'art pour leurs propriétaires et gestionnaires.
